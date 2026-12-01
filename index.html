@@ -1,0 +1,374 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Your Bakery Name</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Figtree:wght@400;500;600;700&family=Great+Vibes&display=swap">
+<style>
+/* Layout: festive party-cake shop front. Berry hero with sprinkles + gold foil, candy-pink and white bands below. One committed look in every theme. */
+:root{
+  color-scheme:light;
+  --berry:#A0155E; --berry-deep:#5C0835; --hot:#FF4D97; --candy:#FFE4EF; --icing:#FFFFFF;
+  --ink:#3B0A25; --muted:#7A4A62; --gold:#E7B544; --gold-hi:#FFE59A; --gold-lo:#B07A1E; --wa:#1E9E55;
+  --display:"Abril Fatface","Didot","Bodoni 72",Georgia,serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --script:"Great Vibes","Snell Roundhand",cursive;
+  --foil:linear-gradient(100deg,var(--gold-lo) 0%,var(--gold) 22%,var(--gold-hi) 42%,var(--gold) 58%,var(--gold-lo) 80%,var(--gold) 100%);
+}
+*{box-sizing:border-box}
+body{background:var(--icing);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6}
+.band{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;text-wrap:balance;margin:0;letter-spacing:.005em}
+h2{font-size:clamp(2.2rem,5vw,3.4rem);color:var(--berry)}
+h3{font-size:1.45rem}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.eyebrow{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--hot)}
+.foil{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.script{font-family:var(--script);font-weight:400}
+
+/* sprinkles: scattered rotated dashes and dots */
+.sprinkles{
+  background-image:
+   radial-gradient(circle,var(--gold) 2.5px,transparent 3px),
+   radial-gradient(circle,#fff 2px,transparent 2.5px),
+   linear-gradient(35deg,transparent 46%,var(--hot) 46% 54%,transparent 54%),
+   linear-gradient(-50deg,transparent 46%,#FFB8D6 46% 54%,transparent 54%),
+   linear-gradient(80deg,transparent 46%,var(--gold-hi) 46% 54%,transparent 54%),
+   radial-gradient(circle,#8FE3D0 2px,transparent 2.5px);
+  background-size:97px 89px,61px 73px,23px 9px,21px 8px,19px 8px,83px 67px;
+  background-position:11px 23px,37px 5px,0 0,0 0,0 0,52px 41px;
+}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;
+  text-decoration:none;border:2px solid transparent;font-size:1rem;cursor:pointer;font-family:var(--body);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(30,158,85,.35)}
+.btn-gold{background:var(--foil);color:var(--berry-deep);box-shadow:0 6px 18px rgba(176,122,30,.35)}
+.btn-line{border-color:var(--berry);color:var(--berry);background:transparent}
+
+/* demo credit bar */
+.demo-bar{background:var(--gold-hi);color:var(--berry-deep);font-size:.9rem;text-align:center;padding-block:9px}
+.demo-bar .tag{display:inline-block;background:var(--berry-deep);color:var(--gold-hi);font-weight:700;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:3px 9px;border-radius:999px;margin-right:6px;vertical-align:1px}
+.credit{color:var(--gold-hi)}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 85% 10%,var(--berry) 0%,var(--berry-deep) 70%);color:#fff;position:relative;overflow:hidden}
+.hero .confetti{position:absolute;inset:0;opacity:.55;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.35) 60%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.35) 60%,transparent 100%)}
+nav{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;flex-wrap:wrap}
+.logo{font-family:var(--display);font-size:1.55rem;text-decoration:none;color:#fff}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:24px;font-size:.95rem;font-weight:600;flex-wrap:wrap}
+.navlinks a{text-decoration:none;color:#FFD3E6}
+.navlinks a:hover{color:#fff}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-block:36px 90px}
+.hero-grid>*{min-width:0}
+.hero h1{font-size:clamp(3rem,7.6vw,5.8rem)}
+.hero h1 .l2{display:block}
+.hero .hi{font-family:var(--script);font-size:clamp(2.2rem,4.5vw,3.2rem);color:#FFC2DD;line-height:1;margin-bottom:6px}
+.lede{font-size:1.15rem;color:#FFE1EE;max-width:36ch;margin-top:22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.rating{display:inline-flex;align-items:center;gap:12px;margin-top:30px;padding:10px 18px;border-radius:999px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);font-size:.95rem;color:#FFE1EE}
+.stars{color:var(--gold);letter-spacing:2px;font-size:1.15rem}
+.rating b{color:#fff;font-variant-numeric:tabular-nums}
+.frame{position:relative;justify-self:center;width:min(100%,400px)}
+.frame .arch{border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:3/4;max-width:100%;
+  border:6px solid transparent;background:var(--foil) border-box;box-shadow:0 30px 60px rgba(30,0,15,.45)}
+.frame img{width:100%;height:100%;object-fit:cover;display:block;border-radius:194px 194px 18px 18px}
+.badge{position:absolute;left:-18px;bottom:36px;width:118px;height:118px;border-radius:50%;background:var(--hot);color:#fff;
+  display:grid;place-items:center;text-align:center;font-weight:700;font-size:.82rem;line-height:1.2;transform:rotate(-10deg);
+  box-shadow:0 10px 24px rgba(0,0,0,.3);border:3px dashed rgba(255,255,255,.7)}
+.badge b{display:block;font-family:var(--display);font-weight:400;font-size:1.35rem}
+/* scalloped icing edge */
+.scallop{height:28px;background:radial-gradient(circle at 50% 0,transparent 0 0,var(--berry-deep) 0) ;position:relative}
+.drip{display:block;width:100%;height:46px;margin-top:-1px}
+
+section{padding-block:80px}
+.head{display:grid;gap:12px;max-width:660px;margin-bottom:44px}
+.head p{color:var(--muted);font-size:1.07rem}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.shot{position:relative;margin:0;border-radius:20px;overflow:hidden;background:var(--candy);aspect-ratio:3/4;max-width:100%;
+  box-shadow:0 14px 30px rgba(92,8,53,.14)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.shot:hover img{transform:scale(1.04)}
+.shot figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--berry);font-weight:700;font-size:.85rem;
+  padding:6px 12px;border-radius:999px}
+.gallery-note{margin-top:22px;color:var(--muted)}
+.gallery-note a{color:var(--berry);font-weight:700}
+
+/* occasions */
+.candy{background:var(--candy)}
+.occasions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.occ{padding:28px;border-radius:22px;background:#fff;display:grid;gap:10px;align-content:start;border:2px solid #FFC9DE}
+.occ p{color:var(--muted)}
+.occ .dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);color:#fff;font-size:1.2rem}
+.occ.feature{grid-column:span 2;grid-row:span 2;background:var(--berry);border-color:var(--berry);color:#fff;padding:36px;align-content:end;
+  position:relative;overflow:hidden;min-height:280px}
+.occ.feature .sprinkles{position:absolute;inset:0;opacity:.35}
+.occ.feature>*{position:relative}
+.occ.feature h3{font-size:clamp(2.2rem,4vw,3rem)}
+.occ.feature p{color:#FFDCEB;max-width:40ch}
+.occ.feature .eyebrow{color:var(--gold-hi)}
+
+/* course */
+.course{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.course>*{min-width:0}
+.days{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.days li{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding:18px 20px;border-radius:18px;background:var(--candy)}
+.days .d{width:62px;height:62px;border-radius:50%;background:var(--berry);color:#fff;display:grid;place-items:center;text-align:center;
+  font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;line-height:1.1}
+.days .d b{display:block;font-family:var(--display);font-size:1.5rem;letter-spacing:0;font-weight:400}
+.days strong{display:block;font-size:1.05rem}
+.days span{color:var(--muted);font-size:.95rem}
+.note{margin-top:16px;color:var(--muted);font-size:.95rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.step{display:grid;gap:8px;align-content:start;background:#fff;border-radius:22px;padding:26px;border:2px solid #FFC9DE}
+.step::before{counter-increment:s;content:counter(s);font-family:var(--display);font-size:2.8rem;line-height:1}
+.step::before{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.step p{color:var(--muted);font-size:.97rem}
+.servings{margin-top:40px;overflow-x:auto;background:#fff;border-radius:22px;padding:8px 20px 18px;border:2px solid #FFC9DE}
+table{border-collapse:collapse;width:100%;min-width:420px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:13px 10px;border-bottom:1px dashed #F3B6CF}
+tr:last-child td{border-bottom:0}
+th{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--hot);font-weight:700}
+td:first-child{font-weight:700;color:var(--berry)}
+.small{font-size:.88rem;color:var(--muted);margin-top:12px}
+
+/* order */
+.order-band{background:radial-gradient(120% 120% at 10% 0%,var(--berry) 0%,var(--berry-deep) 75%);color:#fff;position:relative;overflow:hidden}
+.order-band .confetti{position:absolute;inset:0;opacity:.3;pointer-events:none}
+.order{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:start}
+.order>*{min-width:0}
+.order h2{color:#fff}
+.order .head p{color:#FFDCEB}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;color:var(--ink);border-radius:26px;padding:30px;box-shadow:0 30px 60px rgba(20,0,10,.35)}
+.f{display:grid;gap:6px}
+.f.full{grid-column:1/-1}
+label{font-size:.85rem;font-weight:700;color:var(--berry)}
+input,select,textarea{font:inherit;color:var(--ink);background:#FFF6FA;border:2px solid #FFD0E2;border-radius:12px;padding:11px 12px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--hot);outline:none}
+textarea{min-height:96px;resize:vertical}
+.preview{grid-column:1/-1;background:var(--candy);border-radius:14px;padding:14px 16px;font-size:.92rem;white-space:pre-wrap}
+.formbtns{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.copied{font-size:.9rem;color:var(--wa);font-weight:700}
+
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{padding:28px;border-radius:22px;background:var(--candy);display:grid;gap:6px;align-content:start}
+.big{font-family:var(--display);font-size:1.75rem;color:var(--berry);user-select:all;word-break:break-word}
+.card p{color:var(--muted)}
+footer{background:var(--berry-deep);color:#FFC2DD;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:30px}
+footer .script{font-size:1.8rem;color:var(--gold)}
+
+@media (max-width:900px){
+  .hero-grid,.course,.order{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .occasions,.steps{grid-template-columns:1fr 1fr}
+  .contact{grid-template-columns:1fr}
+  .badge{left:-6px}
+}
+@media (max-width:560px){
+  .occasions,.steps{grid-template-columns:1fr}
+  .occ.feature{grid-column:auto;grid-row:auto}
+  form{grid-template-columns:1fr;padding:22px}
+  .navlinks{display:none}
+  section{padding-block:60px}
+  .badge{width:96px;height:96px;font-size:.72rem}
+  .badge b{font-size:1.1rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero .confetti{animation:fall 30s linear infinite}
+  @keyframes fall{to{background-position:11px 912px,37px 735px,0 270px,0 240px,0 240px,52px 711px}}
+}
+</style>
+
+<div class="demo-bar band"><div class="wrap"><span class="tag">Template</span> Free bakery website template by <b>Stephen-John</b> · Replace the placeholder text and photos</div></div>
+<div class="hero band" id="top">
+  <div class="confetti sprinkles" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">Your <span>Bakery</span></a>
+      <div class="navlinks"><a href="#gallery">Cakes</a><a href="#course">Course</a><a href="#how">How to order</a><a href="#order">Plan your cake</a></div>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <p class="hi">Let's celebrate!</p>
+        <h1><span class="foil">Fresh cakes</span><span class="l2">in Your Town.</span></h1>
+        <p class="lede">Custom birthday, wedding and celebration cakes, designed with you and decorated by hand by [Baker name].</p>
+        <div class="cta">
+          <a class="btn btn-wa" href="https://wa.me/27000000000" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+            WhatsApp us
+          </a>
+          <a class="btn btn-gold" href="#order">Plan your cake</a>
+        </div>
+        <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><b>[rating]</b> from <b>[number]</b> Google reviews</span></div>
+      </div>
+      <div class="frame">
+        <div class="arch"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'%3E%3Crect width='300' height='400' fill='%23FFD0E2'/%3E%3Ctext x='150' y='205' font-family='sans-serif' font-size='22' fill='%23A0155E' text-anchor='middle'%3EYour photo here%3C/text%3E%3C/svg%3E" alt="Two-tier coral cake with white lace piping, sugar pearls and fan decorations"></div>
+        <div class="badge"><span><b>[number]</b>cakes made</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+<svg class="drip" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true" style="fill:#5C0835">
+  <path d="M0 0H1200V10C1170 10 1165 40 1140 40S1110 12 1085 12 1060 30 1035 30 1010 8 980 8 950 44 920 44 895 14 865 14 840 26 810 26 785 6 755 6 730 38 700 38 675 12 645 12 620 30 590 30 565 8 535 8 505 42 475 42 450 14 420 14 395 28 365 28 340 6 310 6 285 36 255 36 230 12 200 12 175 30 145 30 120 8 90 8 65 40 35 40 15 10 0 10Z"/>
+</svg>
+
+<section class="band" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Fresh from our kitchen</p>
+      <h2>Every cake, one of a kind.</h2>
+      <p>Gold leaf, fresh-looking sugar roses, hand-piped lace, butterflies, animal print. Bring your idea and we will bring it to life.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'%3E%3Crect width='300' height='400' fill='%23FFD0E2'/%3E%3Ctext x='150' y='205' font-family='sans-serif' font-size='22' fill='%23A0155E' text-anchor='middle'%3EYour photo here%3C/text%3E%3C/svg%3E" alt="Pink buttercream cake with gold leaf, pink roses and gold chocolates" loading="lazy"><figcaption>Rose garden</figcaption></figure>
+      <figure class="shot"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'%3E%3Crect width='300' height='400' fill='%23FFD0E2'/%3E%3Ctext x='150' y='205' font-family='sans-serif' font-size='22' fill='%23A0155E' text-anchor='middle'%3EYour photo here%3C/text%3E%3C/svg%3E" alt="White and forest-green cake with gold leaf band, navy ribbon and gold spheres" loading="lazy"><figcaption>Gold leaf &amp; ribbon</figcaption></figure>
+      <figure class="shot"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'%3E%3Crect width='300' height='400' fill='%23FFD0E2'/%3E%3Ctext x='150' y='205' font-family='sans-serif' font-size='22' fill='%23A0155E' text-anchor='middle'%3EYour photo here%3C/text%3E%3C/svg%3E" alt="Tall leopard-print cake with white piped borders and gold pearls" loading="lazy"><figcaption>Leopard print</figcaption></figure>
+      <figure class="shot"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'%3E%3Crect width='300' height='400' fill='%23FFD0E2'/%3E%3Ctext x='150' y='205' font-family='sans-serif' font-size='22' fill='%23A0155E' text-anchor='middle'%3EYour photo here%3C/text%3E%3C/svg%3E" alt="White buttercream birthday cake covered in pink and lilac butterflies" loading="lazy"><figcaption>Butterfly birthday</figcaption></figure>
+    </div>
+    <p class="gallery-note">See more on Instagram: <a href="#">@yourbakery</a></p>
+  </div>
+</section>
+
+<section class="band candy" id="cakes">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">What we make</p>
+      <h2>A cake for every celebration.</h2>
+    </div>
+    <div class="occasions">
+      <div class="occ feature">
+        <div class="sprinkles" aria-hidden="true"></div>
+        <p class="eyebrow">Our speciality</p>
+        <h3>Wedding cakes</h3>
+        <p>Tiered, detailed and finished by hand to match your flowers, colours and venue. Book early for the busy wedding months.</p>
+      </div>
+      <div class="occ"><span class="dot" style="background:var(--hot)">B</span><h3>Birthdays</h3><p>First birthdays to milestone 50ths, in any theme you dream up.</p></div>
+      <div class="occ"><span class="dot" style="background:#8A6FD1">C</span><h3>Baby showers &amp; christenings</h3><p>Soft, pretty designs for the newest arrivals.</p></div>
+      <div class="occ"><span class="dot" style="background:var(--gold-lo)">A</span><h3>Anniversaries</h3><p>Celebrate the years with something special.</p></div>
+      <div class="occ"><span class="dot" style="background:#1E8C7E">E</span><h3>Corporate &amp; events</h3><p>Your logo or message on cakes for launches and functions.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="course">
+  <div class="wrap course">
+    <div class="head" style="margin:0">
+      <p class="eyebrow">Learn with us</p>
+      <h2>3-day baking &amp; cake decorating course</h2>
+      <p>Want to start your own baking business, or just wow your dinner guests? We teach the same skills she uses on every cake.</p>
+      <div class="cta" style="margin-top:12px">
+        <a class="btn btn-line" href="https://wa.me/27000000000?text=Hi%2C%20I'd%20like%20to%20know%20about%20your%20next%20cake%20decorating%20course." target="_blank" rel="noopener">Ask about the next course</a>
+      </div>
+    </div>
+    <div>
+      <ol class="days">
+        <li><span class="d">Day<b>1</b></span><div><strong>Baking the base</strong><span>Sponges that hold up, levelling and filling.</span></div></li>
+        <li><span class="d">Day<b>2</b></span><div><strong>Covering &amp; finishing</strong><span>Buttercream, crumb coats and fondant.</span></div></li>
+        <li><span class="d">Day<b>3</b></span><div><strong>Decorating</strong><span>Piping, gold leaf, detail work and a finished cake to take home.</span></div></li>
+      </ol>
+      <p class="note">Small groups. WhatsApp us for dates and the current price.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band candy" id="how">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">How ordering works</p>
+      <h2>From your idea to the cake table.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Send your idea</h3><p>WhatsApp the date, number of guests and photos you love.</p></div>
+      <div class="step"><h3>Get a quote</h3><p>We suggest a size and design and confirms the price.</p></div>
+      <div class="step"><h3>Book your date</h3><p>A deposit secures your date. Custom cakes need at least 2 weeks' notice.</p></div>
+      <div class="step"><h3>Collect &amp; celebrate</h3><p>Your cake is baked fresh and ready on the day.</p></div>
+    </div>
+    <div class="servings">
+      <table>
+        <thead><tr><th>Round cake</th><th>Party slices</th><th>Wedding slices</th></tr></thead>
+        <tbody>
+          <tr><td>15 cm (6")</td><td>10 – 12</td><td>20 – 25</td></tr>
+          <tr><td>20 cm (8")</td><td>16 – 20</td><td>35 – 40</td></tr>
+          <tr><td>25 cm (10")</td><td>30 – 40</td><td>55 – 65</td></tr>
+          <tr><td>3 tiers (15 / 20 / 25 cm)</td><td>60 – 70</td><td>110 – 130</td></tr>
+        </tbody>
+      </table>
+      <p class="small">A rough guide. Wedding slices are smaller finger portions. We will help you pick the right size.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band order-band" id="order">
+  <div class="confetti sprinkles" aria-hidden="true"></div>
+  <div class="wrap order">
+    <div class="head" style="margin:0">
+      <p class="script" style="font-size:2.4rem;color:#FFC2DD;line-height:1">Dream it up</p>
+      <h2>Plan your <span class="foil">cake</span></h2>
+      <p>Fill this in and it becomes a WhatsApp message to us, ready to send. Add your inspiration photos in WhatsApp.</p>
+    </div>
+    <form id="cakeForm" novalidate>
+      <div class="f"><label for="name">Your name</label><input id="name" value="Thandi M."></div>
+      <div class="f"><label for="date">Date needed</label><input id="date" type="date"></div>
+      <div class="f"><label for="occasion">Occasion</label>
+        <select id="occasion"><option>Wedding</option><option selected>Birthday</option><option>Baby shower</option><option>Christening</option><option>Anniversary</option><option>Corporate event</option><option>Other</option></select></div>
+      <div class="f"><label for="guests">Number of guests</label><input id="guests" type="number" min="1" value="30"></div>
+      <div class="f full"><label for="idea">Design idea</label><textarea id="idea">Two tiers, white and gold with pink roses on top. My daughter is turning 21.</textarea></div>
+      <div class="preview" id="preview" aria-live="polite"></div>
+      <div class="formbtns">
+        <a class="btn btn-wa" id="sendWa" href="https://wa.me/27000000000" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <button class="btn btn-line" type="button" id="copyBtn">Copy message</button>
+        <span class="copied" id="copied" hidden>Copied!</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Get in touch</p><h2>Let's make your cake.</h2></div>
+    <div class="contact">
+      <div class="card"><p class="eyebrow">Call or WhatsApp</p><p class="big">000 000 0000</p><p>WhatsApp messages welcome.</p></div>
+      <div class="card"><p class="eyebrow">Find us</p><p class="big" style="font-size:1.4rem">[Street address, town]</p><p>Collection by arrangement.</p></div>
+      <div class="card"><p class="eyebrow">Instagram</p><p class="big" style="font-size:1.25rem"><a href="#">@yourbakery</a></p><p>New cakes posted every week.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band"><div class="wrap"><span class="script">Your Bakery</span><span>© 2026 · Custom cakes &amp; decorating courses · Your Town<br><span class="credit">Template by Stephen-John</span></span></div></footer>
+
+<script>
+(function(){
+  var d=new Date();d.setDate(d.getDate()+21);
+  document.getElementById('date').value=d.toISOString().slice(0,10);
+  function g(i){return document.getElementById(i).value.trim()}
+  function msg(){
+    var dt=g('date')?new Date(g('date')+'T12:00').toLocaleDateString('en-ZA',{day:'numeric',month:'long',year:'numeric'}):'-';
+    return "Hi, I'd like to order a cake.\nName: "+(g('name')||'-')+"\nOccasion: "+g('occasion')+"\nDate: "+dt+"\nGuests: "+(g('guests')||'-')+"\nIdea: "+(g('idea')||'-');
+  }
+  function update(){var m=msg();document.getElementById('preview').textContent=m;
+    document.getElementById('sendWa').href='https://wa.me/27000000000?text='+encodeURIComponent(m)}
+  ['name','date','occasion','guests','idea'].forEach(function(i){document.getElementById(i).addEventListener('input',update)});
+  document.getElementById('cakeForm').addEventListener('submit',function(e){e.preventDefault()});
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var ok=document.getElementById('copied');
+    function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('preview'));var s=getSelection();s.removeAllRanges();s.addRange(r)}
+    try{navigator.clipboard.writeText(msg()).then(function(){ok.hidden=false;setTimeout(function(){ok.hidden=true},2000)},sel)}catch(e){sel()}
+  });
+  update();
+})();
+</script>
+
+</body></html>
